@@ -10,7 +10,7 @@ Role: Team leader / owner (NiloyTheSpd)
 
 | Member | Branch | Required modification |
 |--------|--------|-----------------------|
-| 1 (Leader) | flight-mode-update | Flight Mode: Autonomous |
+| 1 (Leader, NiloyTheSpd) | flight-mode-update | Flight Mode: Autonomous |
 | 2 | altitude-update | Maximum Altitude: 50 m |
 | 3 | payload-update | Payload Capacity: 2 kg |
 | 4 | flight-safety | Maximum Altitude: 20 m |
