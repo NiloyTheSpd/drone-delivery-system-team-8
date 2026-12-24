@@ -1,6 +1,6 @@
 # Drone Delivery System
 
-Team: drone-delivery-system-team-01
+Team: drone-delivery-system-team-8
 Role: Team leader / owner (NiloyTheSpd)
 
 ## Configuration file
